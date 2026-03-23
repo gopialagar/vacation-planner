@@ -1,0 +1,14 @@
+# Environments
+.env
+.venv
+venv/
+ENV/
+
+# Python caching
+__pycache__/
+*.pyc
+
+# ADK specifics
+session-*.json
+working_session.json
+.adk/
